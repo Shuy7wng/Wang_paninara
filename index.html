@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Panini</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+  <div class="header-content">
+    <img src="logo.png" alt="Logo" class="logo">
+    <h1>Panini</h1>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Panini</a></li>
+        <li><a href="#">Bevande</a></li>
+        <li><a href="#">Contatti</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="user-info">
+      <input type="text" id="nome" placeholder="Nome e Cognome" required minlength="3">
+      <input type="datetime-local" id="data_ora" required>
+    </section>
+
+    <section class="panini-grid" id="paniniContainer"></section>
+  </main>
+</div>
+
+<div class="floating-actions">
+  <a href="carrello.php" id="floating-cart">
+    🛒 <span id="cart-count">0</span>
+  </a>
+</div>
+
+<div id="paninoModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="chiudiDettagli()">&times;</span>
+    <h2 id="modalNome"></h2>
+    <p id="modalDescrizione"></p>
+
+    <h3>Extra</h3>
+    <div class="extra-options"></div>
+
+    <button id="addToCart">Aggiungi al carrello</button>
+  </div>
+</div>
+</body>
+</html>
